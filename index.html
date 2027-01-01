@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>斉藤設備工事｜水まわりのことなら何でも安心してお任せください</title>
+<meta name="description" content="伊勢崎市の斉藤設備工事。水まわりのリフォーム、上下水道・給排水・給湯設備、浄化槽設置、修繕、アフターサービス。見積もり無料。電話 0270-76-2463">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff; --ink:#1e2a33; --muted:#5a6b76;
+  --line:#cfe2ee; --blue:#0f5a8a; --deep:#0a4066; --mid:#1a7ab5;
+  --water:#7fb8d8; --wash:#eef6fb; --wash2:#e2f0f8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",serif;
+  font-size:16.5px;line-height:1.9;-webkit-font-smoothing:antialiased;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 76px)}
+@media(min-width:861px){body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
+h1,h2,h3{font-weight:600;line-height:1.55;margin:0;letter-spacing:.06em}
+p{margin:0} a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--mid);outline-offset:3px}
+.en{font-family:Georgia,"Times New Roman","Noto Serif JP",serif;letter-spacing:.28em;text-transform:uppercase}
+
+/* header */
+header{background:var(--deep);color:#fff}
+.header-in{display:flex;align-items:center;gap:32px;padding:18px 0}
+.logo{text-decoration:none;font-size:23px;font-weight:600;letter-spacing:.22em;white-space:nowrap;line-height:1.4;color:#fff}
+.logo small{display:block;font-size:11px;font-weight:400;color:#bcd9ea;letter-spacing:.18em;margin-top:2px}
+nav{margin-left:auto;display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-size:14px;letter-spacing:.14em;color:#dceef7;padding:8px 0}
+nav a:hover{color:#fff;border-bottom:1px solid var(--water)}
+nav a.nav-tel{background:#fff;color:var(--deep);font-size:16px;font-weight:600;letter-spacing:.06em;padding:8px 18px;border-radius:3px}
+nav a.nav-tel:hover{background:var(--wash2);border-bottom:none}
+@media(max-width:820px){nav a:not(.nav-tel){display:none}.logo{font-size:19px}nav a.nav-tel{font-size:14px;padding:7px 12px}}
+
+/* hero with flowing water curves */
+.hero{background:var(--wash);position:relative;overflow:hidden;padding:84px 0 0}
+.hero-flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-in{position:relative;padding-bottom:110px}
+.hero-label{font-size:12px;color:var(--blue);margin-bottom:30px;display:flex;align-items:center;gap:18px}
+.hero-label::after{content:"";height:2px;width:64px;background:var(--mid)}
+.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.65;letter-spacing:.1em;color:var(--deep)}
+.hero h1 .sub{display:block;font-size:.62em;color:var(--blue);letter-spacing:.12em;margin-top:.35em}
+.hero-lead{margin-top:34px;max-width:520px;color:#33454f;font-size:17px}
+.hero-actions{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
+.tel-link{text-decoration:none;background:var(--blue);color:#fff;display:inline-block;padding:12px 30px 14px;border-radius:3px}
+.tel-link:hover{background:var(--deep)}
+.tel-link .tel-label{display:block;font-size:11px;letter-spacing:.24em;color:#bcd9ea;line-height:1.6}
+.tel-link .tel-num{display:block;font-size:30px;letter-spacing:.06em;line-height:1.4;font-weight:600}
+.text-link{text-decoration:none;font-size:15px;letter-spacing:.16em;color:var(--blue);border-bottom:2px solid var(--water);padding:8px 0 5px}
+.text-link:hover{color:var(--deep);border-color:var(--blue)}
+.hero-points{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px 40px;font-size:14.5px;letter-spacing:.12em;color:var(--deep)}
+.hero-points span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mid);margin-right:12px;vertical-align:2px}
+.waves{display:block;width:100%;height:64px;position:relative;margin-top:-64px}
+@media(max-width:760px){.hero{padding:56px 0 0}.hero-in{padding-bottom:92px}.hero h1{font-size:33px}.hero-actions{flex-direction:column;align-items:flex-start}.tel-link .tel-num{font-size:28px}}
+
+/* sections */
+section{padding:84px 0;position:relative}
+section.alt{background:var(--wash)}
+@media(max-width:720px){section{padding:64px 0}}
+.sec-head{margin-bottom:44px;text-align:center}
+.sec-head .drop{display:block;margin:0 auto 14px}
+.sec-head h2{font-size:clamp(25px,3.6vw,33px);letter-spacing:.16em;color:var(--deep)}
+.sec-head .wavy{display:block;margin:16px auto 0}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:15.5px}
+.divider{display:block;width:100%;height:44px;margin-bottom:-44px;position:relative;z-index:1}
+
+/* boxes (parallel info) */
+.box-grid{display:grid;gap:18px}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.cols-4{grid-template-columns:repeat(2,1fr)}.cols-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cols-3,.cols-4,.cols-2{grid-template-columns:1fr}}
+.box{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px 26px;position:relative;overflow:hidden}
+.box::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;
+  background:var(--water);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='5' viewBox='0 0 60 5'%3E%3Cpath d='M0 3 Q15 0 30 3 T60 3 L60 0 L0 0 Z' fill='%23000'/%3E%3C/svg%3E") repeat-x;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='5' viewBox='0 0 60 5'%3E%3Cpath d='M0 3 Q15 0 30 3 T60 3 L60 0 L0 0 Z' fill='%23000'/%3E%3C/svg%3E") repeat-x}
+.box h3{font-size:19px;letter-spacing:.1em;color:var(--deep);margin-bottom:8px}
+.box p{font-size:15px;color:var(--muted);line-height:1.85}
+.box .icon{display:block;margin-bottom:18px}
+.alt .box{border-color:#c3dcee}
+.note{margin-top:36px;text-align:center;font-size:17.5px;letter-spacing:.1em}
+.note strong{color:var(--blue);font-weight:600}
+
+/* message */
+.message{max-width:720px;margin:56px auto 0;background:#fff;border:1px solid var(--line);border-radius:4px;padding:44px 48px;position:relative;overflow:hidden}
+.message::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--blue);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='5' viewBox='0 0 60 5'%3E%3Cpath d='M0 3 Q15 0 30 3 T60 3 L60 0 L0 0 Z' fill='%23000'/%3E%3C/svg%3E") repeat-x;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='5' viewBox='0 0 60 5'%3E%3Cpath d='M0 3 Q15 0 30 3 T60 3 L60 0 L0 0 Z' fill='%23000'/%3E%3C/svg%3E") repeat-x}
+.message h3{font-size:22px;letter-spacing:.14em;color:var(--deep);margin-bottom:20px;text-align:center}
+.message .msg{font-size:16.5px;line-height:2.15;color:#2c3a42}
+.message .from{margin-top:28px;text-align:right;font-size:16.5px;letter-spacing:.14em;color:var(--deep)}
+.message .from small{display:block;font-size:12px;color:var(--muted);letter-spacing:.24em;margin-bottom:4px}
+@media(max-width:720px){.message{padding:36px 26px}}
+
+/* flow (order matters -> numbers kept) */
+.flow-wrap{position:relative}
+.flow-line{display:block;width:100%;height:36px;margin-bottom:6px}
+@media(max-width:900px){.flow-line{display:none}}
+.flow .step{font-size:11px;color:#fff;background:var(--mid);display:inline-block;padding:2px 12px;border-radius:2px;margin-bottom:16px}
+.flow{text-align:left}
+
+/* faq */
+.faq-list{max-width:780px;margin:0 auto}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-size:16.5px;letter-spacing:.06em;position:relative;line-height:1.8;color:var(--deep)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--mid)}
+details[open] summary::after{content:"−"}
+details .a{padding:0 40px 24px 0;font-size:15.5px;color:var(--muted);line-height:1.95}
+
+/* contact */
+.contact{background:var(--deep);color:#fff;text-align:center;padding:0 0 96px;overflow:hidden}
+.contact .waves{margin:0 0 56px}
+.contact h2{font-size:clamp(26px,4vw,36px);letter-spacing:.16em;line-height:1.8;color:#fff}
+.contact .lead{color:#cfe5f1;margin-top:18px;font-size:16px;letter-spacing:.1em}
+.contact .big-tel{display:inline-block;margin-top:40px;text-decoration:none;background:#fff;color:var(--deep);padding:18px 52px 20px;border-radius:3px}
+.contact .big-tel:hover{background:var(--wash2)}
+.contact .big-tel .num{display:block;font-size:clamp(36px,7vw,54px);letter-spacing:.05em;line-height:1.4;font-weight:600}
+.contact .big-tel .fax{display:block;margin-top:6px;font-size:14px;letter-spacing:.16em;color:var(--muted)}
+@media(max-width:720px){.contact{padding-bottom:76px}.contact .big-tel{padding:16px 28px 18px}}
+
+/* company */
+.company{max-width:780px;margin:0 auto}
+.company table{width:100%;border-collapse:collapse;font-size:16px}
+.company th,.company td{padding:18px 0;text-align:left;border-top:1px solid var(--line);vertical-align:top;line-height:1.95}
+.company tr:last-child th,.company tr:last-child td{border-bottom:1px solid var(--line)}
+.company th{width:150px;font-weight:600;letter-spacing:.18em;color:var(--blue);font-size:14.5px;padding-right:32px;white-space:nowrap}
+.company td a{color:var(--blue);text-decoration:none;border-bottom:1px solid var(--water);padding:2px 0}
+@media(max-width:560px){.company th,.company td{display:block;width:100%}.company th{border-bottom:none;padding:16px 0 0}.company td{border-top:none;padding:2px 0 16px}}
+
+/* footer */
+footer{background:var(--deep);color:#dceef7;padding:52px 0 calc(52px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer .fname{font-size:20px;font-weight:600;letter-spacing:.24em;color:#fff}
+footer p{font-size:14px;color:#bcd9ea;margin-top:14px;line-height:2.05;letter-spacing:.06em}
+footer a{color:#fff;text-decoration:none;border-bottom:1px solid var(--water);padding:2px 0}
+
+/* sticky mobile call */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:#fff;border-top:1px solid var(--line);padding:12px 20px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(max-width:860px){.sticky-cta{display:block}}
+.sticky-cta a{display:flex;align-items:center;justify-content:center;gap:14px;text-decoration:none;color:#fff;font-size:17px;font-weight:600;letter-spacing:.1em;padding:13px 12px;border-radius:3px;min-height:54px;background:var(--blue)}
+.sticky-cta a:active{background:var(--deep)}
+.sticky-cta .s-label{font-size:12px;letter-spacing:.2em;color:#bcd9ea;font-weight:400}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="斉藤設備工事 トップへ">
+      斉藤設備工事
+      <small>伊勢崎市の水道設備・水まわりリフォーム</small>
+    </a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#reform">リフォーム</a>
+      <a href="#services">工事内容</a>
+      <a href="#flow">相談の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a class="nav-tel" href="tel:0270762463">0270-76-2463</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <svg class="hero-flow" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M-40 430 C 220 360, 420 500, 680 420 S 1120 330, 1260 400" fill="none" stroke="#7fb8d8" stroke-width="1.5" opacity=".55"/>
+      <path d="M-40 475 C 240 405, 460 545, 720 465 S 1140 375, 1260 445" fill="none" stroke="#1a7ab5" stroke-width="1.5" opacity=".35"/>
+      <path d="M-40 385 C 200 320, 400 455, 650 380 S 1100 290, 1260 355" fill="none" stroke="#a8cfe6" stroke-width="1.5" opacity=".7"/>
+      <path d="M820 90 C 940 60, 1050 130, 1180 95" fill="none" stroke="#7fb8d8" stroke-width="1.5" opacity=".5"/>
+      <path d="M860 130 C 970 102, 1070 168, 1190 135" fill="none" stroke="#a8cfe6" stroke-width="1.5" opacity=".65"/>
+      <g fill="none" stroke="#1a7ab5" stroke-width="1.4" opacity=".75">
+        <path d="M1052 196c7 9 13 16.5 13 23a13 13 0 1 1-26 0c0-6.5 6-14 13-23Z"/>
+        <path d="M1118 262c5 6.5 9.5 12 9.5 16.8a9.5 9.5 0 1 1-19 0c0-4.8 4.5-10.3 9.5-16.8Z" opacity=".7"/>
+        <path d="M972 282c4 5.2 7.6 9.6 7.6 13.4a7.6 7.6 0 1 1-15.2 0c0-3.8 3.6-8.2 7.6-13.4Z" opacity=".55"/>
+      </g>
+    </svg>
+    <div class="wrap hero-in">
+      <p class="hero-label en">Isesaki &mdash; Waterworks</p>
+      <h1>斉藤さんに、<br>頼んでよかった。
+        <span class="sub">水まわりのことなら、何でも安心して<br>お任せください。</span>
+      </h1>
+      <p class="hero-lead">リフォームから水漏れの修繕まで。<br>どこに頼んでいいかわからない水まわりのこと、まずはお気軽に。</p>
+      <div class="hero-actions">
+        <a class="tel-link" href="tel:0270762463" aria-label="斉藤設備工事に電話する 0270-76-2463">
+          <span class="tel-label">お電話はこちら</span>
+          <span class="tel-num">0270-76-2463</span>
+        </a>
+        <a class="text-link" href="#services">工事内容を見る</a>
+      </div>
+      <div class="hero-points">
+        <span>見積もり無料</span>
+        <span>先々代から地元地域で</span>
+        <span>アフターサービス</span>
+      </div>
+    </div>
+    <svg class="waves" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40 Q 100 14 200 40 T 400 40 T 600 40 T 800 40 T 1000 40 T 1200 40 L1200 64 L0 64 Z" fill="#cfe7f4" opacity=".8"/>
+      <path d="M0 50 Q 100 26 200 50 T 400 50 T 600 50 T 800 50 T 1000 50 T 1200 50 L1200 64 L0 64 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <!-- TROUBLES -->
+  <section aria-labelledby="trouble-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="trouble-h">こんなお悩み、ありませんか</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="box-grid cols-3">
+        <div class="box"><h3>蛇口から水が漏れる</h3><p>ポタポタ止まらない、漏水が心配。</p></div>
+        <div class="box"><h3>排水が詰まる</h3><p>流れが悪い、排水管の詰まり。</p></div>
+        <div class="box"><h3>お風呂・トイレを新しく</h3><p>水まわりのリフォーム全般。</p></div>
+        <div class="box"><h3>給湯器を取り替えたい</h3><p>石油給湯器・エコキュート・電気温水器。</p></div>
+        <div class="box"><h3>水道・下水道の工事</h3><p>水道引込・下水道接続・浄化槽の設置。</p></div>
+        <div class="box"><h3>どこに頼めばいい？</h3><p>水まわりのことなら、何でもご相談を。</p></div>
+      </div>
+      <p class="note">見積もりは<strong>無料</strong>です。</p>
+    </div>
+  </section>
+
+  <!-- REFORM -->
+  <svg class="divider" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 Q 100 6 200 26 T 400 26 T 600 26 T 800 26 T 1000 26 T 1200 26 L1200 44 L0 44 Z" fill="#eef6fb"/></svg>
+  <section class="alt" id="reform" aria-labelledby="reform-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="reform-h">水まわりのリフォーム</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="box-grid cols-4">
+        <article class="box">
+          <svg class="icon" width="46" height="40" viewBox="0 0 46 40" fill="none" stroke="#0f5a8a" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 14h34c0 6-4 10-10 11H16c-6-1-10-5-10-11Z"/><path d="M23 25v7M15 36h16"/>
+            <path d="M23 3v5M18 5c1.5 2 2.5 3.4 2.5 4.6a2.5 2.5 0 1 1-5 0C15.5 8.4 16.5 7 18 5Z" stroke="#7fb8d8"/>
+          </svg>
+          <h3>洗面台</h3><p>たっぷり収納、大きなボウル、明るいLED照明。</p>
+        </article>
+        <article class="box">
+          <svg class="icon" width="46" height="40" viewBox="0 0 46 40" fill="none" stroke="#0f5a8a" stroke-width="1.6" aria-hidden="true">
+            <path d="M12 4h16v10H12z"/><path d="M12 18h24c0 7-5 11-12 11h-3c-5 0-9-4-9-11Z"/><path d="M18 29l-2 7h18l-3-7"/>
+            <path d="M8 36q4-2.4 8 0t8 0 8 0 8 0" stroke="#7fb8d8"/>
+          </svg>
+          <h3>トイレ</h3><p>汚れにくく、お手入れ簡単。節水で経済的に。</p>
+        </article>
+        <article class="box">
+          <svg class="icon" width="46" height="40" viewBox="0 0 46 40" fill="none" stroke="#0f5a8a" stroke-width="1.6" aria-hidden="true">
+            <path d="M4 16h38c0 9-6 15-15 15H19C10 31 4 25 4 16Z"/><path d="M10 31l-2 5M36 31l2 5"/>
+            <path d="M10 10q4-3 8 0t8 0 8 0" stroke="#7fb8d8"/>
+            <path d="M38 4v6M34 6h8" stroke="#7fb8d8"/>
+          </svg>
+          <h3>お風呂</h3><p>冷めにくい断熱浴槽と節水シャワーで、ゆったり。</p>
+        </article>
+        <article class="box">
+          <svg class="icon" width="46" height="40" viewBox="0 0 46 40" fill="none" stroke="#0f5a8a" stroke-width="1.6" aria-hidden="true">
+            <path d="M14 36V16a8 8 0 0 1 16 0v3"/><path d="M24 19h12M30 19v4"/>
+            <path d="M30 27c1.6 2.1 2.8 3.6 2.8 5a2.8 2.8 0 1 1-5.6 0c0-1.4 1.2-2.9 2.8-5Z" stroke="#7fb8d8"/>
+            <path d="M6 36h34" stroke="#7fb8d8"/>
+          </svg>
+          <h3>キッチン</h3><p>サッと取り出せて、汚れが落ちやすい素材で。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="services-h">工事・サービスの内容</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="box-grid cols-4">
+        <article class="box"><h3>水まわりのリフォーム</h3><p>浴室・トイレ・キッチン・洗面台</p></article>
+        <article class="box"><h3>上下水道設備</h3><p>水道引込・下水道接続</p></article>
+        <article class="box"><h3>給排水設備</h3><p>給水と排水の設備工事</p></article>
+        <article class="box"><h3>給湯設備</h3><p>石油給湯器・エコキュート・電気温水器</p></article>
+        <article class="box"><h3>浄化槽設置</h3><p>浄化槽の設置工事</p></article>
+        <article class="box"><h3>衛生設備</h3><p>便器・ウォシュレット・手洗器・洗面化粧台</p></article>
+        <article class="box"><h3>修繕</h3><p>漏水修理・蛇口の水漏れ・排水管の詰まり</p></article>
+        <article class="box"><h3>アフターサービス</h3><p>工事のあとも、お気軽に</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REASONS + MESSAGE -->
+  <svg class="divider" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 Q 100 6 200 26 T 400 26 T 600 26 T 800 26 T 1000 26 T 1200 26 L1200 44 L0 44 Z" fill="#eef6fb"/></svg>
+  <section class="alt" aria-labelledby="reasons-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="reasons-h">選ばれる理由</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="box-grid cols-4">
+        <div class="box"><h3>地元の水道屋さん</h3><p>先々代から地元地域の皆様と。</p></div>
+        <div class="box"><h3>見積もり無料</h3><p>まずは電話でお気軽に。</p></div>
+        <div class="box"><h3>何でも相談できる</h3><p>「どこに頼めばいいかわからない」もどうぞ。</p></div>
+        <div class="box"><h3>工事のあとも安心</h3><p>アフターサービスまで含めて。</p></div>
+      </div>
+
+      <div class="message">
+        <h3>代表からのご挨拶</h3>
+        <p class="msg">先々代から地元地域の皆様に大変お世話になっております。水道設備や水まわり、リフォームに関することなら何でも相談出来るよう努力したいと思いますので、従業員ともども今後ともよろしくお願いします。</p>
+        <p class="from"><small>代表</small>斉藤 政敏</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" aria-labelledby="flow-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="flow-h">ご相談の流れ</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="flow-wrap">
+        <svg class="flow-line" viewBox="0 0 1040 36" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M130 18 Q 260 2 390 18 T 650 18 T 910 18" fill="none" stroke="#7fb8d8" stroke-width="1.6" stroke-dasharray="1 7" stroke-linecap="round"/>
+          <g fill="#1a7ab5"><circle cx="130" cy="18" r="4"/><circle cx="390" cy="18" r="4"/><circle cx="650" cy="18" r="4"/><circle cx="910" cy="18" r="4"/></g>
+        </svg>
+        <div class="box-grid cols-4">
+          <div class="box flow"><span class="step en">Step 1</span><h3>電話でご相談</h3><p>気になっていることを、そのままお話しください。</p></div>
+          <div class="box flow"><span class="step en">Step 2</span><h3>見積もり無料</h3><p>内容を確認して、見積もりをご案内します。</p></div>
+          <div class="box flow"><span class="step en">Step 3</span><h3>工事・修繕</h3><p>ご納得いただいてから進めます。</p></div>
+          <div class="box flow"><span class="step en">Step 4</span><h3>アフターサービス</h3><p>工事のあとも、お気軽にご相談を。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="faq-h">よくあるご質問</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>見積もりは無料ですか？</summary>
+          <p class="a">はい、無料です。お気軽にご相談ください。</p>
+        </details>
+        <details>
+          <summary>蛇口の水漏れのような小さな修理でも頼めますか？</summary>
+          <p class="a">はい。漏水修理・蛇口の水漏れ・排水管の詰まりも承っています。</p>
+        </details>
+        <details>
+          <summary>リフォームの助成金や補助金は使えますか？</summary>
+          <p class="a">制度は年度で変わります。現在の内容は電話でご確認ください。申請のご相談もどうぞ。</p>
+        </details>
+        <details>
+          <summary>どこに頼んでいいかわからないことでも相談できますか？</summary>
+          <p class="a">はい。水まわり・リフォームのことなら何でもご相談ください。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" aria-labelledby="contact-h">
+    <svg class="waves" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 L1200 0 L1200 24 Q 1100 50 1000 24 T 800 24 T 600 24 T 400 24 T 200 24 T 0 24 Z" fill="#ffffff"/>
+      <path d="M0 0 L1200 0 L1200 14 Q 1100 38 1000 14 T 800 14 T 600 14 T 400 14 T 200 14 T 0 14 Z" fill="#cfe7f4" opacity=".7"/>
+    </svg>
+    <div class="wrap">
+      <h2 id="contact-h">水まわりのこと、<br>まずはお電話ください</h2>
+      <p class="lead">見積もり無料。お気軽にご相談ください。</p>
+      <a class="big-tel" href="tel:0270762463" aria-label="斉藤設備工事に電話する 0270-76-2463">
+        <span class="num">0270-76-2463</span>
+        <span class="fax">FAX　0270-76-2486</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- COMPANY -->
+  <section aria-labelledby="company-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <svg class="drop" width="16" height="22" viewBox="0 0 14 20" fill="none" aria-hidden="true"><path d="M7 1c2.6 3.3 4.8 6.1 4.8 8.6A4.8 4.8 0 1 1 2.2 9.6C2.2 7.1 4.4 4.3 7 1Z" stroke="#1a7ab5" stroke-width="1.1"/></svg>
+        <h2 id="company-h">会社概要</h2>
+        <svg class="wavy" width="120" height="8" viewBox="0 0 120 8" aria-hidden="true"><path d="M2 4 Q 12 0 22 4 T 42 4 T 62 4 T 82 4 T 102 4 T 122 4" fill="none" stroke="#7fb8d8" stroke-width="1.6"/></svg>
+      </div>
+      <div class="company">
+        <table>
+          <tbody>
+            <tr><th scope="row">会社名</th><td>斉藤設備工事</td></tr>
+            <tr><th scope="row">代表</th><td>斉藤 政敏</td></tr>
+            <tr><th scope="row">住所</th><td>伊勢崎市境伊与久2417-8</td></tr>
+            <tr><th scope="row">電話</th><td><a href="tel:0270762463">0270-76-2463</a></td></tr>
+            <tr><th scope="row">FAX</th><td>0270-76-2486</td></tr>
+            <tr><th scope="row">事業内容</th><td>水まわりリフォーム、上下水道・給排水・給湯設備、浄化槽設置、衛生設備、修繕、アフターサービス</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">斉藤設備工事</p>
+    <p>伊勢崎市境伊与久2417-8<br>
+    電話 <a href="tel:0270762463">0270-76-2463</a>　／　FAX 0270-76-2486</p>
+    <p>水まわりのことなら何でも安心してお任せください。見積もり無料、お気軽にご相談ください。</p>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="tel:0270762463" aria-label="斉藤設備工事に電話する 0270-76-2463">
+    <span class="s-label">お電話</span>
+    <span>0270-76-2463</span>
+  </a>
+</div>
+
+</body>
+</html>
